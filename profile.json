@@ -8,9 +8,9 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "buttons",
     "wave",
+    "socials",
     "about",
     "stack",
     "projects",
