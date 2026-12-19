@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "elyosten",
-  "seed": "#4285F4",
+  "seed": "#FFCC33",
   "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
@@ -27,7 +27,7 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Elyos",
-    "subtitle": "Work for Extra Mod (fork Yandex Music)",
+    "subtitle": "Work Extra Mod (fork Yandex Music).",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
