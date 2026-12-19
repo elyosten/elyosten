@@ -1,14 +1,8 @@
 name: Expressive Profile
 
 on:
-  schedule:
-    - cron: "17 * * * *"
+  # The generator replaces the custom README. Run only to restore the template.
   workflow_dispatch:
-  push:
-    paths:
-      - profile.json
-      - .profile/icons.json
-      - .github/workflows/expressive-profile.yml
 
 permissions:
   contents: write
